@@ -1,6 +1,6 @@
 # Detecção de desalinhamento carpal em radiografia de punho
 
-Isabela de Avellar Meireles, Universidade Veiga de Almeida.
+Isabela de Avellar Meireles, UFF.
 
 Rede convolucional que localiza onze pontos anatômicos no punho e, a partir
 deles, calcula medidas adimensionais de alinhamento carpal. A rede não aprende
